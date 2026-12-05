@@ -13,7 +13,7 @@ Editor Markdown minimalista que funciona diretamente no navegador, sem backend.
 
 ## Como usar
 
-Baixe o arquivo `m2d2.html` e abra-o em um navegador moderno. A renderização Markdown utiliza a biblioteca Marked, carregada via CDN, e requer acesso à internet para carregar essa dependência.
+Baixe o arquivo `index.html` e abra-o em um navegador moderno. A renderização Markdown utiliza a biblioteca Marked, carregada via CDN, e requer acesso à internet para carregar essa dependência.
 
 ## Tecnologias
 
